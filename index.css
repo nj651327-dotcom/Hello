@@ -1,0 +1,28 @@
+/* section 1*/
+section {
+    background-image: url(B2-removebg-preview.png);
+    background-repeat: no-repeat;
+    /* background-attachment: fixed; ata background pic er kaje lage  */
+    background-position: cover;
+    padding: 15rem 0;
+}
+ /* eta home tex er khj kre */
+section {  
+    font-size: 50px;
+    font-weight: 700;
+    color: rgb(8, 8, 8);
+    text-align: center;
+}
+/* section 2 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+
+
+body {
+  background-color: #ffffff;
+}
